@@ -7,8 +7,8 @@ function MakeMap(level, macro_x, macro_y)
     local function findStartingPoint()
         for i, poi in pairs(map.POI.pois) do
             if poi == POI.start then
-                local x = ((i - 1) % map.POI.lupi_metadata.width) // 1
-                local y = ((i - 1) / map.POI.lupi_metadata.width) // 1
+                local x = ((i - 1) % map.metadata.width) // 1
+                local y = ((i - 1) / map.metadata.width) // 1
                 return x * 16, y * 16
             end
         end
@@ -19,8 +19,8 @@ function MakeMap(level, macro_x, macro_y)
     local function look_out_for_boss()
         for i, poi in pairs(map.POI.pois) do
             if poi == POI.boss then
-                local x = ((i - 1) % map.POI.lupi_metadata.width) // 1
-                local y = ((i - 1) / map.POI.lupi_metadata.width) // 1
+                local x = ((i - 1) % map.metadata.width) // 1
+                local y = ((i - 1) / map.metadata.width) // 1
                 return MakeBoss(x * 16 + mdx, y * 16 + mdy, map)
             end
         end
@@ -54,7 +54,7 @@ function MakeMap(level, macro_x, macro_y)
     end
 
     manager.getSize = function()
-        return map.POI.lupi_metadata.width, map.POI.lupi_metadata.height
+        return map.metadata.width, map.metadata.height
     end
 
     manager.poiAt = function(x, y)

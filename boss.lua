@@ -251,10 +251,10 @@ function MakeBoss(sx, sy, map)
 
             if drop.frame < 16 then
                 if drop.frame % 4 < 2 then 
-                    ui.spr(Sprites.img.boss[kind .. "z"], drop.x - 16, drop.y - 16)
+                    ui.spr(Sprites.find(kind .. "z"), drop.x - 16, drop.y - 16)
                 end 
             else 
-                ui.spr(Sprites.img.boss[kind], drop.x - 16, drop.y - 16)
+                ui.spr(Sprites.find(kind), drop.x - 16, drop.y - 16)
             end 
         end
 
@@ -270,7 +270,7 @@ function MakeBoss(sx, sy, map)
 
     boss.draw = function()
         local sprite = spriters[boss.state](boss, map)
-        ui.spr(Sprites.img.boss[sprite], boss.x - boss.width / 2 , boss.y - boss.height / 2)
+        ui.spr(Sprites.find(sprite), boss.x - boss.width / 2 , boss.y - boss.height / 2)
 
         for _, drop in ipairs(boss.drop) do
             drop.draw()
