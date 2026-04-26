@@ -10,4 +10,4 @@ A versão simulada em navegador do jogo está no [itchio](https://lupi-org-br.it
 
 ## Créditos
 
-Carol, Lino, Rafa, Toso, Tulipa.
+Carol, Lino, Marcelo, Rafa, Toso, Tulipa.
