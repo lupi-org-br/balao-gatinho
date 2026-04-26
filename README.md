@@ -8,6 +8,13 @@ Fizemos esta demo para validar as funcionalidades do motor gráfico do Lupi. Voc
 
 A versão simulada em navegador do jogo está no [itchio](https://lupi-org-br.itch.io/balao-gatinho)!
 
+<img width="1899" height="849" alt="image" src="https://github.com/user-attachments/assets/789c6899-8d34-4469-bb85-3962e169172c" />
+
+
 ## Créditos
 
+![créditos](img/items/star/strbgl10.png)
+
 Carol, Lino, Marcelo, Rafa, Toso, Tulipa.
+
+Obrigado por jogar!
