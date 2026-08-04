@@ -1,4 +1,5 @@
-name: Balao Gatinho
+name: Balão Gatinho
 version: 1.63
 developer: Lupi
 public: true
+minify: true
